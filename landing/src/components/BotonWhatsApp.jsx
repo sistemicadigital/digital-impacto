@@ -10,7 +10,10 @@ export default function BotonWhatsApp() {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Escríbenos por WhatsApp"
-      className="fixed bottom-5 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-whatsapp text-white shadow-xl shadow-black/25 focus:outline-none focus-visible:ring-4 focus-visible:ring-whatsapp/50"
+      // Con el aviso de cookies visible se acomoda dentro de su franja
+      // (ver BannerCookies); sin aviso, queda a 1.25rem del borde.
+      style={{ bottom: 'var(--abajo-whatsapp, 1.25rem)' }}
+      className="fixed right-5 z-50 flex transition-[bottom] duration-300 h-14 w-14 items-center justify-center rounded-full bg-whatsapp text-white shadow-xl shadow-black/25 focus:outline-none focus-visible:ring-4 focus-visible:ring-whatsapp/50"
       initial={{ opacity: 0, scale: 0.6 }}
       animate={{ opacity: 1, scale: 1 }}
       transition={{ delay: 1.2, duration: 0.4, ease: 'backOut' }}

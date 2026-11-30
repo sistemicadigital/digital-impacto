@@ -1,0 +1,9 @@
+# Nada de QA ni secretos en los despliegues (aplica a `vercel deploy` desde la CLI;
+# los despliegues desde Git ya excluyen lo que esté en .gitignore).
+pruebas/
+.playwright-mcp/
+playwright-report/
+test-results/
+.env
+.env.*
+!.env.example
