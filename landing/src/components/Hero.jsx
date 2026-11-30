@@ -30,7 +30,9 @@ export default function Hero() {
       />
 
       <motion.div
-        className="relative z-10 flex flex-1 flex-col items-center justify-center gap-10 px-6 py-28 text-center"
+        // Espacios más cortos en móvil: el CTA queda completo por encima
+        // del aviso de cookies en pantallas bajas (iPhone SE / 15)
+        className="relative z-10 flex flex-1 flex-col items-center justify-center gap-6 px-6 pb-28 pt-24 text-center sm:gap-10 sm:py-28"
         initial="hidden"
         animate="visible"
         variants={{ visible: { transition: { staggerChildren: 0.15 } } }}
@@ -72,7 +74,7 @@ export default function Hero() {
           </motion.h1>
 
           <motion.p
-            className="mt-6 max-w-2xl text-lg text-white/80 sm:text-xl"
+            className="mt-4 max-w-2xl text-lg text-white/80 sm:mt-6 sm:text-xl"
             variants={{
               hidden: { opacity: 0, y: 24 },
               visible: { opacity: 1, y: 0, transition: { duration: 0.7 } },
@@ -84,7 +86,7 @@ export default function Hero() {
           <motion.button
             type="button"
             {...calTriggerProps}
-            className="mt-10 rounded-full bg-rojo px-8 py-4 text-base font-bold text-white shadow-xl shadow-rojo/30 transition-colors hover:bg-rojo/90 focus:outline-none focus-visible:ring-4 focus-visible:ring-rojo/50 sm:text-lg"
+            className="mt-6 rounded-full bg-rojo px-8 py-4 sm:mt-10 text-base font-bold text-white shadow-xl shadow-rojo/30 transition-colors hover:bg-rojo/90 focus:outline-none focus-visible:ring-4 focus-visible:ring-rojo/50 sm:text-lg"
             variants={{
               hidden: { opacity: 0, scale: 0.9 },
               visible: {
